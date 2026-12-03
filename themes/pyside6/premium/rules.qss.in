@@ -1,0 +1,11 @@
+QLabel#premiumTitle { color: white; font-size: 31px; font-weight: bold; }
+QLabel#premiumSubtitle { color: #E3FAFF; font-size: 14px; }
+QPushButton[headerAction="true"] { min-width: 62px; min-height: 46px; font-weight: bold; }
+QFrame#premiumKpi { background: @surfaceTint@; border: 1px solid @border@; border-radius: 9px; }
+QLabel[kind="kpiValue"] { font-size: 17px; font-weight: bold; }
+QFrame#premiumPath, QFrame#premiumFooter { background: @surface@; border: 1px solid @border@; border-radius: 9px; }
+QFrame#premiumDrop { background: @surfaceTint@; border: 1px dashed @borderStrong@; border-radius: 9px; }
+QTabBar#premiumTabs::tab { min-height: 27px; padding: 4px 12px; }
+QTabBar#premiumTabs::tab:selected { background: @primary@; color: @onPrimary@; border-color: @primary@; }
+QProgressBar { text-align: center; color: @textPrimary@; }
+

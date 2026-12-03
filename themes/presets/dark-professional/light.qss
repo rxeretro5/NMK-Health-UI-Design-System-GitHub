@@ -1,0 +1,51 @@
+QWidget { background: #EDF6F6; color: #102D39; font-family: "Segoe UI", "Leelawadee UI", "Tahoma"; font-size: 14px; }
+QFrame#card, QFrame#kpi, QFrame#statusbar { background: #FFFFFF; border: 1px solid #C5D9DE; border-radius: 12px; }
+QLabel, QCheckBox, QRadioButton { background: transparent; }
+QLabel#headerTitle { color: white; font-size: 30px; font-weight: 700; }
+QLabel#headerDescription { color: #D4F7F8; }
+QLabel[kind="number"] { font-size: 25px; font-weight: bold; }
+QLabel[kind="muted"] { color: #4C6470; }
+QLabel[kind="success"] { color: #006446; background: #DFE9F4; border-radius: 8px; padding: 5px 8px; }
+QLabel[kind="warning"] { color: #784500; background: #FFF1CF; border-radius: 8px; padding: 5px 8px; }
+QLabel[kind="error"] { color: #AC243B; background: #FDE9EB; border-radius: 8px; padding: 5px 8px; }
+QPushButton, QToolButton { min-height: 30px; padding: 4px 10px; border: 1px solid #68868F; background: #FFFFFF; border-radius: 8px; }
+QPushButton:hover, QToolButton:hover { background: #F3FAFA; border-color: #293F58; }
+QPushButton:pressed, QToolButton:pressed, QToolButton:checked { background: #DFE9F4; }
+QPushButton[tone="primary"] { background: #293F58; color: #FFFFFF; border-color: #293F58; font-weight: bold; }
+QPushButton[tone="primary"]:hover { background: #223348; }
+QPushButton[tone="primary"]:pressed { background: #16263B; }
+QPushButton[tone="danger"] { background: #AC243B; color: #FFFFFF; border-color: #AC243B; }
+QPushButton[tone="danger"]:hover { background: #FDE9EB; color: #AC243B; }
+QPushButton[tone="danger"]:pressed { background: #FFFFFF; color: #AC243B; }
+QPushButton[tone="secondary"] { background: #DFE9F4; }
+QPushButton[tone="secondary"]:hover { background: #F3FAFA; }
+QPushButton[tone="secondary"]:pressed { background: #DFE9F4; border-color: #293F58; }
+QPushButton:disabled, QToolButton:disabled, QPushButton[tone]:disabled { background: #E0E9EB; color: #4C6470; border-color: #C5D9DE; }
+QPushButton:focus, QToolButton:focus, QLineEdit:focus, QComboBox:focus,
+QDateEdit:focus, QCheckBox:focus, QRadioButton:focus, QTableWidget:focus, QTabBar::tab:focus { border: 2px solid #00638D; }
+QLineEdit, QComboBox, QDateEdit { min-height: 32px; padding: 3px 8px; border: 1px solid #68868F; border-radius: 8px; background: #FFFFFF; }
+QLineEdit[invalid="true"] { border: 2px solid #AC243B; }
+QComboBox QAbstractItemView, QMenu, QToolTip { background: #FFFFFF; color: #102D39; border: 1px solid #68868F; selection-background-color: #DFE9F4; selection-color: #102D39; }
+QTabBar::tab { background: #FFFFFF; border: 1px solid #C5D9DE; padding: 8px 12px; border-radius: 6px; }
+QTabBar::tab:hover, QTabBar::tab:selected { background: #DFE9F4; color: #102D39; }
+QTableWidget { background: #FFFFFF; alternate-background-color: #F3FAFA; gridline-color: #C5D9DE; border: 1px solid #C5D9DE; selection-background-color: #DFE9F4; selection-color: #102D39; }
+QHeaderView::section { background: #F3FAFA; color: #102D39; border: 0; border-bottom: 1px solid #C5D9DE; padding: 6px; }
+QListWidget { background: #FFFFFF; border: 1px solid #C5D9DE; }
+QPlainTextEdit#console { background: #092A30; color: #9CF7DA; border: 1px solid #C5D9DE; border-radius: 8px; padding: 8px; font-family: "Consolas", "Leelawadee UI", "Tahoma"; }
+QFrame#dropzone { border: 2px dashed #68868F; border-radius: 10px; background: #F3FAFA; }
+QProgressBar { border: 1px solid #68868F; border-radius: 7px; min-height: 12px; background: #EDF6F6; }
+QProgressBar::chunk { background: #293F58; border-radius: 6px; }
+QScrollArea { border: 0; }
+
+
+QLabel#premiumTitle { color: white; font-size: 31px; font-weight: bold; }
+QLabel#premiumSubtitle { color: #E3FAFF; font-size: 14px; }
+QPushButton[headerAction="true"] { min-width: 62px; min-height: 46px; font-weight: bold; }
+QFrame#premiumKpi { background: #F3FAFA; border: 1px solid #C5D9DE; border-radius: 9px; }
+QLabel[kind="kpiValue"] { font-size: 17px; font-weight: bold; }
+QFrame#premiumPath, QFrame#premiumFooter { background: #FFFFFF; border: 1px solid #C5D9DE; border-radius: 9px; }
+QFrame#premiumDrop { background: #F3FAFA; border: 1px dashed #68868F; border-radius: 9px; }
+QTabBar#premiumTabs::tab { min-height: 27px; padding: 4px 12px; }
+QTabBar#premiumTabs::tab:selected { background: #293F58; color: #FFFFFF; border-color: #293F58; }
+QProgressBar { text-align: center; color: #102D39; }
+

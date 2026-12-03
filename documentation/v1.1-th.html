@@ -1,0 +1,15 @@
+<!doctype html><html lang="th"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>คู่มือ NMK Health UI V1.1</title><link rel="stylesheet" href="../themes/web/components.css"><link rel="stylesheet" href="../showcase/tools/tools.css"></head>
+<body class="wrap tool"><a href="../index.html">กลับ Showcase</a><h1>คู่มือ NMK Health UI V1.1</h1>
+<div class="card stack"><h2>เปิด Premium Desktop Template</h2><p>แตก ZIP ทั้งชุด เปิด index.html จากโฟลเดอร์ V1.1 แล้วกด Premium Template ทดลองเลือกไฟล์และเริ่มจำลองนำเข้า คิว แถบความคืบหน้า และ Log จะแสดงผลจากข้อมูลตัวอย่าง</p><a href="../templates/premium_desktop/index.html">เปิดตัวอย่างออฟไลน์</a>
+<pre class="console">py -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements-pyside6.txt
+.\.venv\Scripts\python.exe templates\premium_desktop\main.py</pre>
+<h2>นำคอมโพเนนต์ไปใช้</h2><p>เปิดคลัง Premium Components ค้นหาชื่อคลาสและคัดลอก Python เชื่อม clicked, files_dropped หรือ currentChanged เข้ากับ handler ที่มีอยู่ ทดลอง examples/legacy_migration.py เพื่อเทียบหน้าต่างเดิมกับ Premium บน SQLite ชั่วคราวโดยใช้ controller และ repository ชุดเดียวกัน</p><a href="../index.html#premium-library">เปิดคลังคอมโพเนนต์</a>
+<h2>เปลี่ยนชุดสีและแก้ Tokens</h2><p>เลือกหนึ่งในหกชุดสีและโหมดในเดโม หรือเปิด Token Editor เพื่อปรับสีและค่าขนาด ส่งออก JSON และ CSS ได้ทั้งสองโหมด ส่วน QSS ใช้โหมดที่เลือก</p><a href="../showcase/tools/token-editor.html">เปิด Design Token Editor</a>
+<h2>ส่งออกเฉพาะ Assets ที่ต้องการ</h2><p>ค้นหาแล้วติ๊กเลือก หน้าส่งออกจะรวมไฟล์ประกอบและประกาศสิทธิ์ใน ZIP จากนั้นแตก ZIP ที่รากของแอปทดสอบเพื่อคงพาธอ้างอิง</p><a href="../showcase/tools/asset-exporter.html">เปิด Asset Pack Exporter</a>
+<h2>สั่ง AI ให้ใช้ชุด V1.1</h2><p>เปิดโปรเจกต์ที่เข้าถึงชุด NMK ได้ ChatGPT Work อ่านไฟล์คำสั่งจากชุดโดยตรง ส่วน Codex ใช้ .agents/skills/ และ Claude Code ใช้ .claude/skills/</p>
+<pre class="console">ใช้ nmk-health-ui-design กับ NMK V1.1
+ปรับหน้า Import ด้วย FileDropZone และ LogConsole
+ใช้ controller, event handlers และ database service เดิม
+ทดสอบข้อมูลจำลอง Light/Dark แล้วรายงานผลที่ตรวจจริง</pre>
+<a href="v1.1-th.md">เปิดคู่มือ Markdown พร้อมขั้นตอนละเอียด</a><a href="guide-th.html">เปิดคู่มือพื้นฐาน V1.0</a></div></body></html>

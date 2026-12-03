@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 180" role="img"><title>technology landscape illustration</title><defs>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#91B9FA"/><stop offset="1" stop-color="#D3F4FF"/></linearGradient>
+    <linearGradient id="base"><stop stop-color="#062F41"/><stop offset=".62" stop-color="#18305E"/><stop offset="1" stop-color="#433B88"/></linearGradient>
+    <linearGradient id="glass" x2="0" y2="1"><stop stop-color="#C0F6FF"/><stop offset="1" stop-color="#46ACBD"/></linearGradient>
+    <linearGradient id="wave"><stop stop-color="#433B88"/><stop offset="1" stop-color="#91B9FA"/></linearGradient>
+    </defs><rect width="1600" height="180" fill="url(#sky)"/><circle cx="1300" cy="44" r="30" fill="#EFFFE3" opacity=".76"/><path d="M650 123L866 45l70 25 85-45 87 39 101-41 151 74 240-41v127H650z" fill="#2B7990" opacity=".63"/>
+    <path d="M613 141l234-58 91 24 105-39 120 56 95-40 147 42 195-33v87H613z" fill="#2C8D89" opacity=".75"/>
+    <path d="M760 148q144-64 286-9t240-15q113-34 314 0v56H760z" fill="#58B59A"/>
+    <path d="M850 168q179-46 321-17t429-21v50H850z" fill="#91CDC0"/><g transform="translate(1020,45)" fill="#334576" stroke="#B6DFFF" stroke-width="2">
+<path d="M36 29l88 31 86-43m-86 43 86 32M36 29L18 86l106-26" fill="none"/>
+<rect x="88" y="37" width="72" height="46" rx="9"/><path d="M97 52h54m-54 15h36" stroke="#9DF8F1"/>
+<circle cx="36" cy="29" r="13"/><circle cx="210" cy="17" r="13"/><circle cx="210" cy="92" r="13"/><circle cx="18" cy="86" r="9"/>
+<g fill="#92F3EC" stroke="none"><circle cx="36" cy="29" r="5"/><circle cx="210" cy="17" r="5"/><circle cx="210" cy="92" r="5"/></g></g></svg>

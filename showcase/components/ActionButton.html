@@ -1,0 +1,8 @@
+<!doctype html><html lang="th"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ActionButton · NMK Component</title>
+<link rel="stylesheet" href="../../themes/web/components.css"><link rel="stylesheet" href="../tools/tools.css"><script defer src="../../themes/web/theme.js"></script><script defer src="copy.js"></script></head>
+<body class="wrap tool"><div class="row between"><a href="../../index.html#premium-library">กลับคลังคอมโพเนนต์</a><button class="btn" data-theme-toggle><span>โหมดมืด</span></button></div><h1>ปุ่มคำสั่ง</h1><p>ActionButton</p><main class="card stack"><h2>การใช้งาน</h2><p>กำหนด tone เป็น primary, secondary, outline หรือ danger และเชื่อมสัญญาณ clicked กับ handler เดิม</p>
+<pre class="console" id="component-code">from themes.pyside6.premium import ActionButton
+
+button = ActionButton("บันทึก", "general/save", "primary")
+button.clicked.connect(controller.save)
+button.recolor(icons, theme.palette["onPrimary"])</pre><div class="row"><button class="btn primary" id="copy-python">คัดลอก Python</button><a href="../../components/PREMIUM.md">ตัวอย่างแอปตั้งต้น</a><a href="../../templates/premium_desktop/index.html">ดูในเทมเพลต</a></div></main><div class="toast" id="toast" role="status" hidden></div></body></html>

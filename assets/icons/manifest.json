@@ -1,0 +1,986 @@
+[
+  {
+    "name": "home",
+    "group": "general",
+    "path": "assets/icons/general/home.svg",
+    "style": "outline"
+  },
+  {
+    "name": "dashboard",
+    "group": "general",
+    "path": "assets/icons/general/dashboard.svg",
+    "style": "outline"
+  },
+  {
+    "name": "menu",
+    "group": "general",
+    "path": "assets/icons/general/menu.svg",
+    "style": "outline"
+  },
+  {
+    "name": "settings",
+    "group": "general",
+    "path": "assets/icons/general/settings.svg",
+    "style": "outline"
+  },
+  {
+    "name": "help",
+    "group": "general",
+    "path": "assets/icons/general/help.svg",
+    "style": "outline"
+  },
+  {
+    "name": "information",
+    "group": "general",
+    "path": "assets/icons/general/information.svg",
+    "style": "outline"
+  },
+  {
+    "name": "search",
+    "group": "general",
+    "path": "assets/icons/general/search.svg",
+    "style": "outline"
+  },
+  {
+    "name": "filter",
+    "group": "general",
+    "path": "assets/icons/general/filter.svg",
+    "style": "outline"
+  },
+  {
+    "name": "refresh",
+    "group": "general",
+    "path": "assets/icons/general/refresh.svg",
+    "style": "outline"
+  },
+  {
+    "name": "close",
+    "group": "general",
+    "path": "assets/icons/general/close.svg",
+    "style": "outline"
+  },
+  {
+    "name": "check",
+    "group": "general",
+    "path": "assets/icons/general/check.svg",
+    "style": "outline"
+  },
+  {
+    "name": "add",
+    "group": "general",
+    "path": "assets/icons/general/add.svg",
+    "style": "outline"
+  },
+  {
+    "name": "edit",
+    "group": "general",
+    "path": "assets/icons/general/edit.svg",
+    "style": "outline"
+  },
+  {
+    "name": "delete",
+    "group": "general",
+    "path": "assets/icons/general/delete.svg",
+    "style": "outline"
+  },
+  {
+    "name": "save",
+    "group": "general",
+    "path": "assets/icons/general/save.svg",
+    "style": "outline"
+  },
+  {
+    "name": "print",
+    "group": "general",
+    "path": "assets/icons/general/print.svg",
+    "style": "outline"
+  },
+  {
+    "name": "copy",
+    "group": "general",
+    "path": "assets/icons/general/copy.svg",
+    "style": "outline"
+  },
+  {
+    "name": "download",
+    "group": "general",
+    "path": "assets/icons/general/download.svg",
+    "style": "outline"
+  },
+  {
+    "name": "upload",
+    "group": "general",
+    "path": "assets/icons/general/upload.svg",
+    "style": "outline"
+  },
+  {
+    "name": "chevron-down",
+    "group": "general",
+    "path": "assets/icons/general/chevron-down.svg",
+    "style": "outline"
+  },
+  {
+    "name": "chevron-right",
+    "group": "general",
+    "path": "assets/icons/general/chevron-right.svg",
+    "style": "outline"
+  },
+  {
+    "name": "arrow-left",
+    "group": "general",
+    "path": "assets/icons/general/arrow-left.svg",
+    "style": "outline"
+  },
+  {
+    "name": "arrow-right",
+    "group": "general",
+    "path": "assets/icons/general/arrow-right.svg",
+    "style": "outline"
+  },
+  {
+    "name": "calendar",
+    "group": "general",
+    "path": "assets/icons/general/calendar.svg",
+    "style": "outline"
+  },
+  {
+    "name": "star",
+    "group": "general",
+    "path": "assets/icons/general/star.svg",
+    "style": "outline"
+  },
+  {
+    "name": "eye",
+    "group": "general",
+    "path": "assets/icons/general/eye.svg",
+    "style": "outline"
+  },
+  {
+    "name": "eye-off",
+    "group": "general",
+    "path": "assets/icons/general/eye-off.svg",
+    "style": "outline"
+  },
+  {
+    "name": "more",
+    "group": "general",
+    "path": "assets/icons/general/more.svg",
+    "style": "outline"
+  },
+  {
+    "name": "bookmark",
+    "group": "general",
+    "path": "assets/icons/general/bookmark.svg",
+    "style": "outline"
+  },
+  {
+    "name": "play",
+    "group": "general",
+    "path": "assets/icons/general/play.svg",
+    "style": "outline"
+  },
+  {
+    "name": "pause",
+    "group": "general",
+    "path": "assets/icons/general/pause.svg",
+    "style": "outline"
+  },
+  {
+    "name": "expand",
+    "group": "general",
+    "path": "assets/icons/general/expand.svg",
+    "style": "outline"
+  },
+  {
+    "name": "database",
+    "group": "database",
+    "path": "assets/icons/database/database.svg",
+    "style": "outline"
+  },
+  {
+    "name": "open-database",
+    "group": "database",
+    "path": "assets/icons/database/open-database.svg",
+    "style": "outline"
+  },
+  {
+    "name": "new-database",
+    "group": "database",
+    "path": "assets/icons/database/new-database.svg",
+    "style": "outline"
+  },
+  {
+    "name": "copy-database",
+    "group": "database",
+    "path": "assets/icons/database/copy-database.svg",
+    "style": "outline"
+  },
+  {
+    "name": "delete-database",
+    "group": "database",
+    "path": "assets/icons/database/delete-database.svg",
+    "style": "outline"
+  },
+  {
+    "name": "sql",
+    "group": "database",
+    "path": "assets/icons/database/sql.svg",
+    "style": "outline"
+  },
+  {
+    "name": "table",
+    "group": "database",
+    "path": "assets/icons/database/table.svg",
+    "style": "outline"
+  },
+  {
+    "name": "backup",
+    "group": "database",
+    "path": "assets/icons/database/backup.svg",
+    "style": "outline"
+  },
+  {
+    "name": "restore",
+    "group": "database",
+    "path": "assets/icons/database/restore.svg",
+    "style": "outline"
+  },
+  {
+    "name": "synchronize",
+    "group": "database",
+    "path": "assets/icons/database/synchronize.svg",
+    "style": "outline"
+  },
+  {
+    "name": "database-check",
+    "group": "database",
+    "path": "assets/icons/database/database-check.svg",
+    "style": "outline"
+  },
+  {
+    "name": "database-warning",
+    "group": "database",
+    "path": "assets/icons/database/database-warning.svg",
+    "style": "outline"
+  },
+  {
+    "name": "database-lock",
+    "group": "database",
+    "path": "assets/icons/database/database-lock.svg",
+    "style": "outline"
+  },
+  {
+    "name": "layers",
+    "group": "database",
+    "path": "assets/icons/database/layers.svg",
+    "style": "outline"
+  },
+  {
+    "name": "index",
+    "group": "database",
+    "path": "assets/icons/database/index.svg",
+    "style": "outline"
+  },
+  {
+    "name": "merge",
+    "group": "database",
+    "path": "assets/icons/database/merge.svg",
+    "style": "outline"
+  },
+  {
+    "name": "file",
+    "group": "files",
+    "path": "assets/icons/files/file.svg",
+    "style": "outline"
+  },
+  {
+    "name": "folder",
+    "group": "files",
+    "path": "assets/icons/files/folder.svg",
+    "style": "outline"
+  },
+  {
+    "name": "open-folder",
+    "group": "files",
+    "path": "assets/icons/files/open-folder.svg",
+    "style": "outline"
+  },
+  {
+    "name": "zip",
+    "group": "files",
+    "path": "assets/icons/files/zip.svg",
+    "style": "outline"
+  },
+  {
+    "name": "csv",
+    "group": "files",
+    "path": "assets/icons/files/csv.svg",
+    "style": "outline"
+  },
+  {
+    "name": "excel",
+    "group": "files",
+    "path": "assets/icons/files/excel.svg",
+    "style": "outline"
+  },
+  {
+    "name": "pdf",
+    "group": "files",
+    "path": "assets/icons/files/pdf.svg",
+    "style": "outline"
+  },
+  {
+    "name": "json",
+    "group": "files",
+    "path": "assets/icons/files/json.svg",
+    "style": "outline"
+  },
+  {
+    "name": "txt",
+    "group": "files",
+    "path": "assets/icons/files/txt.svg",
+    "style": "outline"
+  },
+  {
+    "name": "xml",
+    "group": "files",
+    "path": "assets/icons/files/xml.svg",
+    "style": "outline"
+  },
+  {
+    "name": "import",
+    "group": "files",
+    "path": "assets/icons/files/import.svg",
+    "style": "outline"
+  },
+  {
+    "name": "export",
+    "group": "files",
+    "path": "assets/icons/files/export.svg",
+    "style": "outline"
+  },
+  {
+    "name": "file-check",
+    "group": "files",
+    "path": "assets/icons/files/file-check.svg",
+    "style": "outline"
+  },
+  {
+    "name": "file-error",
+    "group": "files",
+    "path": "assets/icons/files/file-error.svg",
+    "style": "outline"
+  },
+  {
+    "name": "file-upload",
+    "group": "files",
+    "path": "assets/icons/files/file-upload.svg",
+    "style": "outline"
+  },
+  {
+    "name": "file-download",
+    "group": "files",
+    "path": "assets/icons/files/file-download.svg",
+    "style": "outline"
+  },
+  {
+    "name": "image",
+    "group": "files",
+    "path": "assets/icons/files/image.svg",
+    "style": "outline"
+  },
+  {
+    "name": "attachment",
+    "group": "files",
+    "path": "assets/icons/files/attachment.svg",
+    "style": "outline"
+  },
+  {
+    "name": "archive",
+    "group": "files",
+    "path": "assets/icons/files/archive.svg",
+    "style": "outline"
+  },
+  {
+    "name": "clipboard",
+    "group": "files",
+    "path": "assets/icons/files/clipboard.svg",
+    "style": "outline"
+  },
+  {
+    "name": "hospital",
+    "group": "healthcare",
+    "path": "assets/icons/healthcare/hospital.svg",
+    "style": "outline"
+  },
+  {
+    "name": "health-center",
+    "group": "healthcare",
+    "path": "assets/icons/healthcare/health-center.svg",
+    "style": "outline"
+  },
+  {
+    "name": "medical-cross",
+    "group": "healthcare",
+    "path": "assets/icons/healthcare/medical-cross.svg",
+    "style": "outline"
+  },
+  {
+    "name": "patient",
+    "group": "healthcare",
+    "path": "assets/icons/healthcare/patient.svg",
+    "style": "outline"
+  },
+  {
+    "name": "doctor",
+    "group": "healthcare",
+    "path": "assets/icons/healthcare/doctor.svg",
+    "style": "outline"
+  },
+  {
+    "name": "nurse",
+    "group": "healthcare",
+    "path": "assets/icons/healthcare/nurse.svg",
+    "style": "outline"
+  },
+  {
+    "name": "medical-record",
+    "group": "healthcare",
+    "path": "assets/icons/healthcare/medical-record.svg",
+    "style": "outline"
+  },
+  {
+    "name": "medicine",
+    "group": "healthcare",
+    "path": "assets/icons/healthcare/medicine.svg",
+    "style": "outline"
+  },
+  {
+    "name": "heart",
+    "group": "healthcare",
+    "path": "assets/icons/healthcare/heart.svg",
+    "style": "outline"
+  },
+  {
+    "name": "blood-pressure",
+    "group": "healthcare",
+    "path": "assets/icons/healthcare/blood-pressure.svg",
+    "style": "outline"
+  },
+  {
+    "name": "laboratory",
+    "group": "healthcare",
+    "path": "assets/icons/healthcare/laboratory.svg",
+    "style": "outline"
+  },
+  {
+    "name": "vaccine",
+    "group": "healthcare",
+    "path": "assets/icons/healthcare/vaccine.svg",
+    "style": "outline"
+  },
+  {
+    "name": "diagnosis",
+    "group": "healthcare",
+    "path": "assets/icons/healthcare/diagnosis.svg",
+    "style": "outline"
+  },
+  {
+    "name": "treatment",
+    "group": "healthcare",
+    "path": "assets/icons/healthcare/treatment.svg",
+    "style": "outline"
+  },
+  {
+    "name": "ambulance",
+    "group": "healthcare",
+    "path": "assets/icons/healthcare/ambulance.svg",
+    "style": "outline"
+  },
+  {
+    "name": "thermometer",
+    "group": "healthcare",
+    "path": "assets/icons/healthcare/thermometer.svg",
+    "style": "outline"
+  },
+  {
+    "name": "microscope",
+    "group": "healthcare",
+    "path": "assets/icons/healthcare/microscope.svg",
+    "style": "outline"
+  },
+  {
+    "name": "first-aid",
+    "group": "healthcare",
+    "path": "assets/icons/healthcare/first-aid.svg",
+    "style": "outline"
+  },
+  {
+    "name": "pill-bottle",
+    "group": "healthcare",
+    "path": "assets/icons/healthcare/pill-bottle.svg",
+    "style": "outline"
+  },
+  {
+    "name": "person",
+    "group": "geography",
+    "path": "assets/icons/geography/person.svg",
+    "style": "outline"
+  },
+  {
+    "name": "people",
+    "group": "geography",
+    "path": "assets/icons/geography/people.svg",
+    "style": "outline"
+  },
+  {
+    "name": "family",
+    "group": "geography",
+    "path": "assets/icons/geography/family.svg",
+    "style": "outline"
+  },
+  {
+    "name": "house",
+    "group": "geography",
+    "path": "assets/icons/geography/house.svg",
+    "style": "outline"
+  },
+  {
+    "name": "village",
+    "group": "geography",
+    "path": "assets/icons/geography/village.svg",
+    "style": "outline"
+  },
+  {
+    "name": "community",
+    "group": "geography",
+    "path": "assets/icons/geography/community.svg",
+    "style": "outline"
+  },
+  {
+    "name": "district",
+    "group": "geography",
+    "path": "assets/icons/geography/district.svg",
+    "style": "outline"
+  },
+  {
+    "name": "province",
+    "group": "geography",
+    "path": "assets/icons/geography/province.svg",
+    "style": "outline"
+  },
+  {
+    "name": "map",
+    "group": "geography",
+    "path": "assets/icons/geography/map.svg",
+    "style": "outline"
+  },
+  {
+    "name": "location",
+    "group": "geography",
+    "path": "assets/icons/geography/location.svg",
+    "style": "outline"
+  },
+  {
+    "name": "gps",
+    "group": "geography",
+    "path": "assets/icons/geography/gps.svg",
+    "style": "outline"
+  },
+  {
+    "name": "navigation",
+    "group": "geography",
+    "path": "assets/icons/geography/navigation.svg",
+    "style": "outline"
+  },
+  {
+    "name": "globe",
+    "group": "geography",
+    "path": "assets/icons/geography/globe.svg",
+    "style": "outline"
+  },
+  {
+    "name": "mountain",
+    "group": "geography",
+    "path": "assets/icons/geography/mountain.svg",
+    "style": "outline"
+  },
+  {
+    "name": "compass",
+    "group": "geography",
+    "path": "assets/icons/geography/compass.svg",
+    "style": "outline"
+  },
+  {
+    "name": "route",
+    "group": "geography",
+    "path": "assets/icons/geography/route.svg",
+    "style": "outline"
+  },
+  {
+    "name": "bar-chart",
+    "group": "analytics",
+    "path": "assets/icons/analytics/bar-chart.svg",
+    "style": "outline"
+  },
+  {
+    "name": "line-chart",
+    "group": "analytics",
+    "path": "assets/icons/analytics/line-chart.svg",
+    "style": "outline"
+  },
+  {
+    "name": "pie-chart",
+    "group": "analytics",
+    "path": "assets/icons/analytics/pie-chart.svg",
+    "style": "outline"
+  },
+  {
+    "name": "area-chart",
+    "group": "analytics",
+    "path": "assets/icons/analytics/area-chart.svg",
+    "style": "outline"
+  },
+  {
+    "name": "statistics",
+    "group": "analytics",
+    "path": "assets/icons/analytics/statistics.svg",
+    "style": "outline"
+  },
+  {
+    "name": "report",
+    "group": "analytics",
+    "path": "assets/icons/analytics/report.svg",
+    "style": "outline"
+  },
+  {
+    "name": "analytics",
+    "group": "analytics",
+    "path": "assets/icons/analytics/analytics.svg",
+    "style": "outline"
+  },
+  {
+    "name": "trend-up",
+    "group": "analytics",
+    "path": "assets/icons/analytics/trend-up.svg",
+    "style": "outline"
+  },
+  {
+    "name": "trend-down",
+    "group": "analytics",
+    "path": "assets/icons/analytics/trend-down.svg",
+    "style": "outline"
+  },
+  {
+    "name": "kpi",
+    "group": "analytics",
+    "path": "assets/icons/analytics/kpi.svg",
+    "style": "outline"
+  },
+  {
+    "name": "data-quality",
+    "group": "analytics",
+    "path": "assets/icons/analytics/data-quality.svg",
+    "style": "outline"
+  },
+  {
+    "name": "duplicate-check",
+    "group": "analytics",
+    "path": "assets/icons/analytics/duplicate-check.svg",
+    "style": "outline"
+  },
+  {
+    "name": "validation",
+    "group": "analytics",
+    "path": "assets/icons/analytics/validation.svg",
+    "style": "outline"
+  },
+  {
+    "name": "scatter",
+    "group": "analytics",
+    "path": "assets/icons/analytics/scatter.svg",
+    "style": "outline"
+  },
+  {
+    "name": "funnel-chart",
+    "group": "analytics",
+    "path": "assets/icons/analytics/funnel-chart.svg",
+    "style": "outline"
+  },
+  {
+    "name": "histogram",
+    "group": "analytics",
+    "path": "assets/icons/analytics/histogram.svg",
+    "style": "outline"
+  },
+  {
+    "name": "target",
+    "group": "analytics",
+    "path": "assets/icons/analytics/target.svg",
+    "style": "outline"
+  },
+  {
+    "name": "gauge",
+    "group": "analytics",
+    "path": "assets/icons/analytics/gauge.svg",
+    "style": "outline"
+  },
+  {
+    "name": "terminal",
+    "group": "system",
+    "path": "assets/icons/system/terminal.svg",
+    "style": "outline"
+  },
+  {
+    "name": "console",
+    "group": "system",
+    "path": "assets/icons/system/console.svg",
+    "style": "outline"
+  },
+  {
+    "name": "code",
+    "group": "system",
+    "path": "assets/icons/system/code.svg",
+    "style": "outline"
+  },
+  {
+    "name": "python",
+    "group": "system",
+    "path": "assets/icons/system/python.svg",
+    "style": "outline"
+  },
+  {
+    "name": "api",
+    "group": "system",
+    "path": "assets/icons/system/api.svg",
+    "style": "outline"
+  },
+  {
+    "name": "network",
+    "group": "system",
+    "path": "assets/icons/system/network.svg",
+    "style": "outline"
+  },
+  {
+    "name": "server",
+    "group": "system",
+    "path": "assets/icons/system/server.svg",
+    "style": "outline"
+  },
+  {
+    "name": "shield",
+    "group": "system",
+    "path": "assets/icons/system/shield.svg",
+    "style": "outline"
+  },
+  {
+    "name": "lock",
+    "group": "system",
+    "path": "assets/icons/system/lock.svg",
+    "style": "outline"
+  },
+  {
+    "name": "unlock",
+    "group": "system",
+    "path": "assets/icons/system/unlock.svg",
+    "style": "outline"
+  },
+  {
+    "name": "tools",
+    "group": "system",
+    "path": "assets/icons/system/tools.svg",
+    "style": "outline"
+  },
+  {
+    "name": "bug",
+    "group": "system",
+    "path": "assets/icons/system/bug.svg",
+    "style": "outline"
+  },
+  {
+    "name": "debug",
+    "group": "system",
+    "path": "assets/icons/system/debug.svg",
+    "style": "outline"
+  },
+  {
+    "name": "performance",
+    "group": "system",
+    "path": "assets/icons/system/performance.svg",
+    "style": "outline"
+  },
+  {
+    "name": "process",
+    "group": "system",
+    "path": "assets/icons/system/process.svg",
+    "style": "outline"
+  },
+  {
+    "name": "cpu",
+    "group": "system",
+    "path": "assets/icons/system/cpu.svg",
+    "style": "outline"
+  },
+  {
+    "name": "plug",
+    "group": "system",
+    "path": "assets/icons/system/plug.svg",
+    "style": "outline"
+  },
+  {
+    "name": "cloud",
+    "group": "system",
+    "path": "assets/icons/system/cloud.svg",
+    "style": "outline"
+  },
+  {
+    "name": "keyboard",
+    "group": "system",
+    "path": "assets/icons/system/keyboard.svg",
+    "style": "outline"
+  },
+  {
+    "name": "success",
+    "group": "status",
+    "path": "assets/icons/status/success.svg",
+    "style": "outline"
+  },
+  {
+    "name": "warning",
+    "group": "status",
+    "path": "assets/icons/status/warning.svg",
+    "style": "outline"
+  },
+  {
+    "name": "error",
+    "group": "status",
+    "path": "assets/icons/status/error.svg",
+    "style": "outline"
+  },
+  {
+    "name": "information-status",
+    "group": "status",
+    "path": "assets/icons/status/information-status.svg",
+    "style": "outline"
+  },
+  {
+    "name": "pending",
+    "group": "status",
+    "path": "assets/icons/status/pending.svg",
+    "style": "outline"
+  },
+  {
+    "name": "processing",
+    "group": "status",
+    "path": "assets/icons/status/processing.svg",
+    "style": "outline"
+  },
+  {
+    "name": "completed",
+    "group": "status",
+    "path": "assets/icons/status/completed.svg",
+    "style": "outline"
+  },
+  {
+    "name": "failed",
+    "group": "status",
+    "path": "assets/icons/status/failed.svg",
+    "style": "outline"
+  },
+  {
+    "name": "online",
+    "group": "status",
+    "path": "assets/icons/status/online.svg",
+    "style": "outline"
+  },
+  {
+    "name": "offline",
+    "group": "status",
+    "path": "assets/icons/status/offline.svg",
+    "style": "outline"
+  },
+  {
+    "name": "notification",
+    "group": "status",
+    "path": "assets/icons/status/notification.svg",
+    "style": "outline"
+  },
+  {
+    "name": "notification-off",
+    "group": "status",
+    "path": "assets/icons/status/notification-off.svg",
+    "style": "outline"
+  },
+  {
+    "name": "loading",
+    "group": "status",
+    "path": "assets/icons/status/loading.svg",
+    "style": "outline"
+  },
+  {
+    "name": "flag",
+    "group": "status",
+    "path": "assets/icons/status/flag.svg",
+    "style": "outline"
+  },
+  {
+    "name": "activity",
+    "group": "status",
+    "path": "assets/icons/status/activity.svg",
+    "style": "outline"
+  },
+  {
+    "name": "blocked",
+    "group": "status",
+    "path": "assets/icons/status/blocked.svg",
+    "style": "outline"
+  },
+  {
+    "name": "mute",
+    "group": "status",
+    "path": "assets/icons/status/mute.svg",
+    "style": "outline"
+  },
+  {
+    "name": "volume",
+    "group": "status",
+    "path": "assets/icons/status/volume.svg",
+    "style": "outline"
+  },
+  {
+    "name": "home-filled",
+    "group": "general",
+    "path": "assets/icons/general/home-filled.svg",
+    "style": "filled"
+  },
+  {
+    "name": "star-filled",
+    "group": "general",
+    "path": "assets/icons/general/star-filled.svg",
+    "style": "filled"
+  },
+  {
+    "name": "medical-cross-filled",
+    "group": "healthcare",
+    "path": "assets/icons/healthcare/medical-cross-filled.svg",
+    "style": "filled"
+  },
+  {
+    "name": "location-filled",
+    "group": "geography",
+    "path": "assets/icons/geography/location-filled.svg",
+    "style": "filled"
+  },
+  {
+    "name": "success-filled",
+    "group": "status",
+    "path": "assets/icons/status/success-filled.svg",
+    "style": "filled"
+  },
+  {
+    "name": "warning-filled",
+    "group": "status",
+    "path": "assets/icons/status/warning-filled.svg",
+    "style": "filled"
+  }
+]

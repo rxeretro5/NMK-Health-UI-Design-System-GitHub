@@ -1,0 +1,39 @@
+QWidget { background: @background@; color: @textPrimary@; font-family: "Segoe UI", "Leelawadee UI", "Tahoma"; font-size: 14px; }
+QFrame#card, QFrame#kpi, QFrame#statusbar { background: @surface@; border: 1px solid @border@; border-radius: 12px; }
+QLabel, QCheckBox, QRadioButton { background: transparent; }
+QLabel#headerTitle { color: white; font-size: 30px; font-weight: 700; }
+QLabel#headerDescription { color: #D4F7F8; }
+QLabel[kind="number"] { font-size: 25px; font-weight: bold; }
+QLabel[kind="muted"] { color: @textMuted@; }
+QLabel[kind="success"] { color: @success@; background: @selection@; border-radius: 8px; padding: 5px 8px; }
+QLabel[kind="warning"] { color: @warning@; background: @warningSoft@; border-radius: 8px; padding: 5px 8px; }
+QLabel[kind="error"] { color: @danger@; background: @dangerSoft@; border-radius: 8px; padding: 5px 8px; }
+QPushButton, QToolButton { min-height: 30px; padding: 4px 10px; border: 1px solid @borderStrong@; background: @surface@; border-radius: 8px; }
+QPushButton:hover, QToolButton:hover { background: @surfaceTint@; border-color: @primary@; }
+QPushButton:pressed, QToolButton:pressed, QToolButton:checked { background: @selection@; }
+QPushButton[tone="primary"] { background: @primary@; color: @onPrimary@; border-color: @primary@; font-weight: bold; }
+QPushButton[tone="primary"]:hover { background: @hover@; }
+QPushButton[tone="primary"]:pressed { background: @active@; }
+QPushButton[tone="danger"] { background: @danger@; color: @onDanger@; border-color: @danger@; }
+QPushButton[tone="danger"]:hover { background: @dangerSoft@; color: @danger@; }
+QPushButton[tone="danger"]:pressed { background: @surface@; color: @danger@; }
+QPushButton[tone="secondary"] { background: @selection@; }
+QPushButton[tone="secondary"]:hover { background: @surfaceTint@; }
+QPushButton[tone="secondary"]:pressed { background: @selection@; border-color: @primary@; }
+QPushButton:disabled, QToolButton:disabled, QPushButton[tone]:disabled { background: @disabled@; color: @textMuted@; border-color: @border@; }
+QPushButton:focus, QToolButton:focus, QLineEdit:focus, QComboBox:focus,
+QDateEdit:focus, QCheckBox:focus, QRadioButton:focus, QTableWidget:focus, QTabBar::tab:focus { border: 2px solid @focus@; }
+QLineEdit, QComboBox, QDateEdit { min-height: 32px; padding: 3px 8px; border: 1px solid @borderStrong@; border-radius: 8px; background: @surface@; }
+QLineEdit[invalid="true"] { border: 2px solid @danger@; }
+QComboBox QAbstractItemView, QMenu, QToolTip { background: @surface@; color: @textPrimary@; border: 1px solid @borderStrong@; selection-background-color: @selection@; selection-color: @textPrimary@; }
+QTabBar::tab { background: @surface@; border: 1px solid @border@; padding: 8px 12px; border-radius: 6px; }
+QTabBar::tab:hover, QTabBar::tab:selected { background: @selection@; color: @textPrimary@; }
+QTableWidget { background: @surface@; alternate-background-color: @surfaceTint@; gridline-color: @border@; border: 1px solid @border@; selection-background-color: @selection@; selection-color: @textPrimary@; }
+QHeaderView::section { background: @surfaceTint@; color: @textPrimary@; border: 0; border-bottom: 1px solid @border@; padding: 6px; }
+QListWidget { background: @surface@; border: 1px solid @border@; }
+QPlainTextEdit#console { background: @console@; color: @consoleText@; border: 1px solid @border@; border-radius: 8px; padding: 8px; font-family: "Consolas", "Leelawadee UI", "Tahoma"; }
+QFrame#dropzone { border: 2px dashed @borderStrong@; border-radius: 10px; background: @surfaceTint@; }
+QProgressBar { border: 1px solid @borderStrong@; border-radius: 7px; min-height: 12px; background: @background@; }
+QProgressBar::chunk { background: @primary@; border-radius: 6px; }
+QScrollArea { border: 0; }
+

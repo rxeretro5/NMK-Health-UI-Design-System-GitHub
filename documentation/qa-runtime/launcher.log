@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "E:\.00 UI Design\NMK_Health_UI_Assets\NMK_Health_UI_Design_System_V1.1\templates\premium_desktop\main.py", line 6, in <module>
+    from themes.pyside6.binding import QtWidgets
+  File "E:\.00 UI Design\NMK_Health_UI_Assets\NMK_Health_UI_Design_System_V1.1\themes\pyside6\binding.py", line 9, in <module>
+    from PySide6 import QtCore, QtGui, QtSvg, QtWidgets
+ModuleNotFoundError: No module named 'PySide6'
+Premium demo failed (exit 1). See documentation\v1.1-th.html for setup.
+Press any key to continue . . . 

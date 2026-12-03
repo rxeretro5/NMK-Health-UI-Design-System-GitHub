@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="th">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NMK Health UI Design System</title><link rel="icon" href="brand/app_icons/nmk-health.ico">
+<link rel="stylesheet" href="themes/web/components.css"><link rel="stylesheet" href="showcase/showcase.css">
+<script defer src="themes/web/theme.js"></script><script defer src="showcase/token-data.js"></script><script defer src="showcase/icon-data.js"></script><script defer src="showcase/showcase.js"></script><script defer src="showcase/component-data.js"></script><script defer src="showcase/component-cards.js"></script></head>
+<body>
+<a class="skip btn" href="#content">ข้ามไปที่เนื้อหา</a>
+<header class="top"><div class="wrap">
+<a class="brand" href="#overview"><img src="brand/logos/symbol.svg" alt="">NMK Health UI</a>
+<nav aria-label="เมนูหลัก"><a href="#premium">Premium</a><a href="#brand">แบรนด์</a><a href="#colors">สี</a><a href="#icons">ไอคอน</a><a href="#components">คอมโพเนนต์</a><a href="#templates">เทมเพลต</a><a href="documentation/guide-th.html">คู่มือ</a></nav>
+<button class="btn" data-theme-toggle type="button"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 15a8 8 0 0 1-11-11A8.5 8.5 0 1 0 20 15z"/></svg><span>โหมดมืด</span></button>
+</div></header>
+<div class="hero" id="overview"><div class="wrap"><div class="hero-copy">
+<h1>NMK Health UI<br>Design System</h1>
+<p>ชุดออกแบบสำหรับโปรแกรมข้อมูลและงานสาธารณสุข ใช้ไอคอน ธีม และเทมเพลตร่วมกันได้ทั้งเดสก์ท็อปและเว็บ</p>
+<div class="row"><a class="btn hero-btn" href="#templates">ดูเทมเพลต</a><a class="btn glass" href="#icons">เปิดคลังไอคอน</a></div>
+</div></div></div>
+<main class="wrap shell" id="content">
+<aside class="card side"><h2>สารบัญ</h2><nav class="side-nav" aria-label="สารบัญ">
+<a href="#overview">ภาพรวม</a><a href="#premium">Premium Desktop</a><a href="#premium-library">คลัง PySide6</a><a href="#premium-art">Premium Artwork</a><a href="#brand">แบรนด์และโลโก้</a><a href="#colors">ระบบสี</a><a href="#typography">ตัวอักษร</a><a href="#icons">คลังไอคอน</a><a href="#backgrounds">ภาพพื้นหลัง</a><a href="#illustrations">ภาพประกอบ</a><a href="#components">คอมโพเนนต์</a><a href="#templates">เทมเพลตโปรแกรม</a><a href="#code">ตัวอย่างโค้ด</a><a href="documentation/guide-th.html">คู่มือการใช้งาน</a><a href="#license">สิทธิ์การใช้งาน</a></nav></aside>
+<div class="main-content"><section id="premium"><div class="section-head"><h2>Premium Desktop · V1.1</h2><p>หน้าต่างนำเข้าแบบออฟไลน์และเครื่องมือสำหรับนำดีไซน์ไปใช้ในโปรแกรมอื่น</p></div>
+<div class="grid"><article class="card"><h3>Data Import Studio</h3><p>แถบฐานข้อมูล ตัวชี้วัด คิวไฟล์ ความคืบหน้า และ Log ในหน้าต่างเดียว</p><a class="btn primary" href="templates/premium_desktop/index.html">เปิด Premium Template</a></article>
+<article class="card"><h3>Design Token Editor</h3><p>ปรับชุดสี ฟอนต์ และขนาด แล้วส่งออก JSON, CSS หรือ QSS</p><a class="btn" href="showcase/tools/token-editor.html">แก้ Design Tokens</a></article>
+<article class="card"><h3>Asset Pack Exporter</h3><p>เลือกทรัพยากรและดาวน์โหลด ZIP พร้อมพาธและประกาศสิทธิ์</p><a class="btn" href="showcase/tools/asset-exporter.html">จัดชุด Assets</a></article></div>
+<p><a href="documentation/v1.1-th.html">คู่มือ V1.1 ภาษาไทย</a> · <a href="#premium-library">คลังคอมโพเนนต์ PySide6</a></p></section>
+<section id="premium-library"><div class="section-head"><h2>คลัง Premium Components</h2><p>ค้นหาคลาส PySide6 แล้วเปิดรายละเอียดหรือคัดลอกตัวอย่างจากการ์ด</p></div><label class="field">ค้นหาคอมโพเนนต์<input type="search" id="component-search" placeholder="เช่น FileDropZone, LogConsole"></label><div class="grid" id="premium-components"></div></section>
+<section id="premium-art"><h2>Premium Backgrounds &amp; Illustrations</h2><div class="grid"><article class="card gallery-item"><img class="banner" src="assets/premium/backgrounds/healthcare.svg" alt=""><a href="assets/premium/backgrounds/healthcare.svg">healthcare · Background</a><a href="assets/premium/illustrations/healthcare.svg">Illustration</a></article><article class="card gallery-item"><img class="banner" src="assets/premium/backgrounds/analytics.svg" alt=""><a href="assets/premium/backgrounds/analytics.svg">analytics · Background</a><a href="assets/premium/illustrations/analytics.svg">Illustration</a></article><article class="card gallery-item"><img class="banner" src="assets/premium/backgrounds/technology.svg" alt=""><a href="assets/premium/backgrounds/technology.svg">technology · Background</a><a href="assets/premium/illustrations/technology.svg">Illustration</a></article><article class="card gallery-item"><img class="banner" src="assets/premium/backgrounds/administrative.svg" alt=""><a href="assets/premium/backgrounds/administrative.svg">administrative · Background</a><a href="assets/premium/illustrations/administrative.svg">Illustration</a></article></div></section>
+<section id="brand"><div class="section-head"><h2>แบรนด์และโลโก้</h2><p>สัญลักษณ์ข้อมูล สุขภาพ และการเชื่อมต่อสำหรับโปรแกรมในชุดเดียวกัน</p></div><div class="grid" id="logo-grid"></div><p><a href="brand/brand_guidelines/logo-usage.md">คู่มือการใช้โลโก้</a> · <a href="brand/app_icons/nmk-health.ico">ไอคอนโปรแกรม Windows</a></p></section>
+<section id="colors"><div class="section-head"><h2>ระบบสี</h2><p>สลับโหมดแล้วคลิกแถบสีเพื่อคัดลอกรหัส HEX</p></div><div class="card"><div class="row between"><strong id="color-label">สีตามบทบาท</strong><div class="row"><a href="design_tokens/color_palette.html">เปิดแผ่นสี</a><a href="design_tokens/color_palette.png">ดาวน์โหลด PNG</a><a href="design_tokens/design_tokens.json">Design tokens</a></div></div><div id="swatches" class="swatches"></div></div></section>
+<section id="typography"><h2>ตัวอักษร</h2><div class="card" id="type-grid"></div></section>
+<section id="icons"><div class="section-head"><h2>คลังไอคอน</h2><p>ค้นหาชื่อภาษาอังกฤษหรือเลือกหมวดหมู่ ดาวน์โหลด SVG ได้จากชื่อไอคอน</p></div>
+<div class="card"><div class="row"><label class="field">ค้นหาไอคอน<input id="icon-search" type="search" placeholder="เช่น database, map"></label><label class="field">หมวดหมู่<select id="icon-category"><option value="">ทุกหมวด</option></select></label><label class="field">รูปแบบ<select id="icon-style"><option value="">ทุกแบบ</option><option value="outline">เส้น</option><option value="filled">ทึบ</option></select></label></div><p id="icon-count" class="muted" aria-live="polite"></p><div class="icons" id="icon-grid"></div></div></section>
+<section id="backgrounds"><h2>ภาพพื้นหลังและลวดลาย</h2><div class="grid" id="background-grid"></div></section>
+<section id="illustrations"><h2>ภาพประกอบ</h2><div class="grid" id="illustration-grid"></div></section>
+<section id="components"><div class="section-head"><h2>คอมโพเนนต์</h2><p>ทดลองปุ่ม ฟอร์ม ตาราง การแจ้งเตือน และการนำเข้าไฟล์</p></div><div id="component-grid" class="grid"></div></section>
+<section id="templates"><div class="section-head"><h2>เทมเพลตโปรแกรม</h2><p>ทุกตัวอย่างใช้ข้อมูลจำลองและเปิดได้แบบออฟไลน์</p></div><div class="grid" id="template-grid">
+<article class="card"><h3>ภาพรวมระบบ</h3><p>ภาพรวมงานและจำนวนรายการในแต่ละหมวด</p><a class="btn" href="templates/dashboard/index.html">เปิด ภาพรวมระบบ</a> <a href="templates/dashboard/main.py">Python</a></article>
+<article class="card"><h3>นำเข้าข้อมูล</h3><p>เลือกไฟล์ CSV, JSON หรือ ZIP และตรวจรายชื่อก่อนเริ่ม</p><a class="btn" href="templates/data_import/index.html">เปิด นำเข้าข้อมูล</a> <a href="templates/data_import/main.py">Python</a></article>
+<article class="card"><h3>ส่งออกข้อมูล</h3><p>เลือกรูปแบบและดาวน์โหลดชุดข้อมูลจำลอง</p><a class="btn" href="templates/data_export/index.html">เปิด ส่งออกข้อมูล</a> <a href="templates/data_export/main.py">Python</a></article>
+<article class="card"><h3>จัดการฐานข้อมูล</h3><p>เพิ่มและลบชื่อฐานข้อมูลในรายการจำลอง</p><a class="btn" href="templates/database_manager/index.html">เปิด จัดการฐานข้อมูล</a> <a href="templates/database_manager/main.py">Python</a></article>
+<article class="card"><h3>ค้นหาข้อมูล</h3><p>ค้นหาชื่อและหมวดหมู่จากทะเบียนตัวอย่าง</p><a class="btn" href="templates/search/index.html">เปิด ค้นหาข้อมูล</a> <a href="templates/search/main.py">Python</a></article>
+<article class="card"><h3>ข้อมูลสาธารณสุข</h3><p>ภาพรวมตัวชี้วัดของหน่วยบริการสมมติ</p><a class="btn" href="templates/healthcare/index.html">เปิด ข้อมูลสาธารณสุข</a> <a href="templates/healthcare/main.py">Python</a></article>
+<article class="card"><h3>วิเคราะห์และสถิติ</h3><p>ดูแนวโน้มจากชุดข้อมูลสังเคราะห์</p><a class="btn" href="templates/analytics/index.html">เปิด วิเคราะห์และสถิติ</a> <a href="templates/analytics/main.py">Python</a></article>
+<article class="card"><h3>ศูนย์รายงาน</h3><p>ค้นหาและเปิดรายละเอียดรายงานตัวอย่าง</p><a class="btn" href="templates/reports/index.html">เปิด ศูนย์รายงาน</a> <a href="templates/reports/main.py">Python</a></article>
+<article class="card"><h3>แผนที่และพื้นที่</h3><p>ดูจุดตัวอย่างบนแผนที่สมมติที่ใช้ได้แบบออฟไลน์</p><a class="btn" href="templates/maps/index.html">เปิด แผนที่และพื้นที่</a> <a href="templates/maps/main.py">Python</a></article>
+<article class="card"><h3>ตั้งค่าและเครื่องมือ</h3><p>ทดลองตั้งค่าการแสดงผลและการแจ้งเตือน</p><a class="btn" href="templates/settings/index.html">เปิด ตั้งค่าและเครื่องมือ</a> <a href="templates/settings/main.py">Python</a></article>
+</div></section>
+<section id="code"><h2>ตัวอย่างโค้ด</h2><div class="card"><pre class="console" id="code-snippet">&lt;link rel="stylesheet" href="themes/web/components.css"&gt;
+&lt;script defer src="themes/web/theme.js"&gt;&lt;/script&gt;
+&lt;button class="btn primary"&gt;บันทึก&lt;/button&gt;</pre><button type="button" class="btn" id="copy-code">คัดลอกโค้ด</button> <a href="documentation/guide-th.html">วิธีเชื่อมต่อ Framework</a></div></section>
+<section id="license"><h2>สิทธิ์การใช้งาน</h2><div class="card"><p>โลโก้ ไอคอน และภาพประกอบวาดขึ้นสำหรับโครงการนี้</p><a href="LICENSES/NOTICE.md">License และ Attribution</a></div></section>
+</div></main>
+<footer class="footer"><div class="wrap row between"><span>NMK Health UI Design System · V1.1</span><a href="#overview">กลับด้านบน</a></div></footer>
+<div class="toast" id="toast" role="status" hidden></div>
+<dialog id="confirm"><form method="dialog"><h2>ยืนยันการทดลอง</h2><p>ตัวอย่างนี้ใช้ข้อมูลจำลอง</p><div class="row"><button class="btn" value="cancel" autofocus>ยกเลิก</button><button class="btn primary" value="confirm">ยืนยัน</button></div></form></dialog>
+</body></html>
+

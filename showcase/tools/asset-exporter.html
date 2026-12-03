@@ -1,0 +1,6 @@
+<!doctype html><html lang="th"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Asset Pack Exporter · NMK V1.1</title>
+<link rel="stylesheet" href="../../themes/web/components.css"><link rel="stylesheet" href="tools.css"><script defer src="pack-data.js"></script><script defer src="zip.js"></script><script defer src="exporter.js"></script></head>
+<body class="wrap tool"><a href="../../index.html">กลับ Showcase</a><h1>Asset Pack Exporter</h1><p>เลือกไฟล์ที่ต้องการ ZIP จะคงพาธภายในชุดและแนบรายการสิทธิ์กับไฟล์ที่จำเป็นต่อการใช้งาน</p>
+<div class="card stack"><div class="row tool-actions"><label class="field">ค้นหาไฟล์<input id="filter" type="search" placeholder="เช่น healthcare, location"></label><label class="field">ประเภท<select id="kind"><option value="">ทุกประเภท</option></select></label><button class="btn" id="select-visible">เลือกผลค้นหาทั้งหมด</button><button class="btn" id="clear-choices">ล้างการเลือก</button></div>
+<div class="pack-list"><div id="asset-list"></div></div>
+<div class="row between"><output id="selected" aria-live="polite"></output><button class="btn primary" id="export">ส่งออก ZIP</button></div><output id="zip-message" role="status"></output></div></body></html>

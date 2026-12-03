@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 180" role="img" preserveAspectRatio="none"><title>healthcare premium header</title><defs>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#6ADDD8"/><stop offset="1" stop-color="#D2F8FA"/></linearGradient>
+    <linearGradient id="base"><stop stop-color="#062F41"/><stop offset=".62" stop-color="#064E57"/><stop offset="1" stop-color="#008771"/></linearGradient>
+    <linearGradient id="glass" x2="0" y2="1"><stop stop-color="#C0F6FF"/><stop offset="1" stop-color="#46ACBD"/></linearGradient>
+    <linearGradient id="wave"><stop stop-color="#008771"/><stop offset="1" stop-color="#6ADDD8"/></linearGradient>
+    </defs><rect width="1600" height="180" fill="url(#sky)"/><circle cx="1300" cy="44" r="30" fill="#EFFFE3" opacity=".76"/><path d="M650 123L866 45l70 25 85-45 87 39 101-41 151 74 240-41v127H650z" fill="#2B7990" opacity=".63"/>
+    <path d="M613 141l234-58 91 24 105-39 120 56 95-40 147 42 195-33v87H613z" fill="#2C8D89" opacity=".75"/>
+    <path d="M760 148q144-64 286-9t240-15q113-34 314 0v56H760z" fill="#58B59A"/>
+    <path d="M850 168q179-46 321-17t429-21v50H850z" fill="#91CDC0"/><g transform="translate(888,55)">
+<ellipse cx="115" cy="102" rx="124" ry="12" fill="#164c64" opacity=".25"/>
+<path d="M7 54h213v48H7z" fill="#edfefe"/>
+<path d="M0 49h227v10H0z" fill="#0A7180"/>
+<path d="M68 41l46-29 46 29v61H68z" fill="#f9ffff"/>
+<path d="M61 42l53-34 54 35" stroke="#126778" stroke-width="4" fill="none"/>
+<circle cx="114" cy="42" r="11" fill="#d1fcf3"/>
+<path d="M114 36v12m-6-6h12" stroke="#087A62" stroke-width="4"/>
+<path d="M22 66h28v21H22zm60-5h64v41H82zm96 5h28v21h-28z" fill="url(#glass)" stroke="#0D6F7B" stroke-width="3"/>
+<path d="M34 66v21m80-26v41m78-36v21" stroke="#CAF8FB" stroke-width="2"/>
+<path d="M76 101h77l13 7H64z" fill="#caf6f4"/>
+</g><g transform="translate(864,137) scale(1.2)"><ellipse cy="10" rx="24" ry="6" fill="#2c746a" opacity=".28"/><path d="M0 10v-30" stroke="#326c5a" stroke-width="3"/><path d="M-23-13q2-16 12-16 4-14 17-10 14 1 18 16 5 13-11 15h-27q-14-1-9-5z" fill="#287c64"/><path d="M-17-21q4-10 11-8 6-12 17-3 7 2 9 10-17-5-37 1z" fill="#70ba83"/></g><g transform="translate(884,156) scale(0.8)"><ellipse cy="10" rx="24" ry="6" fill="#2c746a" opacity=".28"/><path d="M0 10v-30" stroke="#326c5a" stroke-width="3"/><path d="M-23-13q2-16 12-16 4-14 17-10 14 1 18 16 5 13-11 15h-27q-14-1-9-5z" fill="#287c64"/><path d="M-17-21q4-10 11-8 6-12 17-3 7 2 9 10-17-5-37 1z" fill="#70ba83"/></g><g transform="translate(1140,150) scale(1.15)"><ellipse cy="10" rx="24" ry="6" fill="#2c746a" opacity=".28"/><path d="M0 10v-30" stroke="#326c5a" stroke-width="3"/><path d="M-23-13q2-16 12-16 4-14 17-10 14 1 18 16 5 13-11 15h-27q-14-1-9-5z" fill="#287c64"/><path d="M-17-21q4-10 11-8 6-12 17-3 7 2 9 10-17-5-37 1z" fill="#70ba83"/></g><g transform="translate(1197,135) scale(0.85)"><ellipse cy="10" rx="24" ry="6" fill="#2c746a" opacity=".28"/><path d="M0 10v-30" stroke="#326c5a" stroke-width="3"/><path d="M-23-13q2-16 12-16 4-14 17-10 14 1 18 16 5 13-11 15h-27q-14-1-9-5z" fill="#287c64"/><path d="M-17-21q4-10 11-8 6-12 17-3 7 2 9 10-17-5-37 1z" fill="#70ba83"/></g><g transform="translate(1261,152) scale(1.16)"><ellipse cy="10" rx="24" ry="6" fill="#2c746a" opacity=".28"/><path d="M0 10v-30" stroke="#326c5a" stroke-width="3"/><path d="M-23-13q2-16 12-16 4-14 17-10 14 1 18 16 5 13-11 15h-27q-14-1-9-5z" fill="#287c64"/><path d="M-17-21q4-10 11-8 6-12 17-3 7 2 9 10-17-5-37 1z" fill="#70ba83"/></g><g transform="translate(1421,151) scale(0.85)"><ellipse cy="10" rx="24" ry="6" fill="#2c746a" opacity=".28"/><path d="M0 10v-30" stroke="#326c5a" stroke-width="3"/><path d="M-23-13q2-16 12-16 4-14 17-10 14 1 18 16 5 13-11 15h-27q-14-1-9-5z" fill="#287c64"/><path d="M-17-21q4-10 11-8 6-12 17-3 7 2 9 10-17-5-37 1z" fill="#70ba83"/></g><path d="M0 0h530c171 4 283 84 415 139 63 26 168 38 265 41H0Z" fill="url(#base)"/>
+    <path d="M498 0h68c177 13 285 89 414 137 83 30 167 39 265 43h-73c-99-6-178-18-237-42C789 77 665 9 498 0z" fill="url(#wave)" opacity=".8"/>
+    <path d="M0 167c230-77 478-35 640 13H0Z" fill="#54dac2" opacity=".14"/>
+    <path d="M1600 0h-80c-97 10-182 44-222 82 119-48 205-49 302-41z" fill="#077879" opacity=".38"/></svg>

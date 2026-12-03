@@ -1,0 +1,22 @@
+<!doctype html><html lang="th"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NMK Data Import Studio</title><link rel="stylesheet" href="../../themes/web/components.css"><link rel="stylesheet" href="premium.css">
+<script defer src="../../themes/web/theme.js"></script><script defer src="../../showcase/presets.js"></script><script defer src="premium.js"></script></head>
+<body><a class="skip btn" href="#workspace">ข้ามไปพื้นที่ทำงาน</a>
+<div class="studio">
+<div class="windowbar row between"><a href="../../index.html">NMK Health UI</a><div class="row"><label for="preset">ชุดสี</label><select id="preset"></select><button class="btn" data-theme-toggle><span>โหมดมืด</span></button></div></div>
+<header class="studio-header"><div class="wordmark"><img src="../../brand/logos/symbol.svg" alt=""><div><h1>NMK Data Import Studio</h1><p>คลังข้อมูล • ตรวจสอบไฟล์ • นำเข้าและออกรายงานแบบออฟไลน์</p></div></div>
+<div class="head-actions row"><button class="btn" id="db-open"><img src="../../assets/icons/database/open-database.svg" alt="">เปิดฐาน</button><button class="btn" id="db-demo"><img src="../../assets/icons/database/new-database.svg" alt="">สร้างฐานจำลอง</button><button class="btn" id="db-copy"><img src="../../assets/icons/database/copy-database.svg" alt="">คัดลอกพาธ</button><button class="btn danger" id="db-clear">ล้างพาธ</button><input id="db-file" type="file" accept=".duckdb,.sqlite,.db" hidden></div></header>
+<section class="meta" aria-label="สถานะฐานข้อมูล"><label class="path">ฐานข้อมูล <input type="text" readonly id="db-path" value="workspace/sample-data.duckdb"></label><div class="kpis">
+<div class="metric"><span>ทะเบียนจำลอง</span><strong>1,248</strong></div><div class="metric"><span>พื้นที่จำลอง</span><strong>512</strong></div><div class="metric"><span>ไฟล์ในคิว</span><strong id="metric-queue">0</strong></div></div><span class="badge" id="db-state">ฐานจำลองพร้อมใช้งาน</span></section>
+<nav class="work-tabs tabs" aria-label="ส่วนในหน้าต่าง"><a class="btn" href="#db-path">ภาพรวม</a><a class="btn" href="#workspace" aria-current="page">นำเข้าข้อมูล</a><a class="btn" href="#queue">ไฟล์ในคิว</a><a class="btn" href="#import-log">ผลตรวจสอบ</a></nav>
+<main id="workspace" class="workspace card"><h2>นำเข้าข้อมูลจากไฟล์</h2>
+<div class="row between import-actions"><div class="row"><button class="btn secondary" id="add">เพิ่มไฟล์</button><button class="btn" id="folder">เพิ่มจากโฟลเดอร์</button><button class="btn" id="remove">ลบรายการที่เลือก</button><button class="btn" id="clear">ล้างรายการ</button></div><button class="btn primary" id="run">เริ่มจำลองนำเข้า</button>
+<input type="file" id="input-files" accept=".zip,.csv,.json" multiple hidden><input type="file" id="input-folder" webkitdirectory multiple hidden></div>
+<div class="queue-title"><strong id="queue">ไฟล์ในคิว</strong><span class="badge" id="queue-count">0 รายการ</span></div>
+<div class="drop studio-drop" id="drop"><img src="../../assets/premium/illustrations/import.svg" alt=""><div><strong>ลากและวางไฟล์ที่นี่</strong><p>รองรับ ZIP, CSV และ JSON</p></div><button class="btn" id="browse">เลือกไฟล์</button></div>
+<div class="table-scroll" id="queue-table" hidden><table><thead><tr><th scope="col">เลือก</th><th scope="col">ชื่อไฟล์</th><th scope="col">ขนาด</th><th scope="col">สถานะ</th></tr></thead><tbody></tbody></table></div>
+<div class="progress-line"><span id="progress-label" aria-live="polite">พร้อมเริ่ม</span><progress id="progress" max="100" value="0" aria-label="ความคืบหน้าการนำเข้า"></progress></div>
+<h3>ผลการทำงาน</h3><pre class="console studio-log" id="import-log" tabindex="0" aria-live="polite">[INFO] เปิด NMK Data Import Studio
+[INFO] พร้อมรับไฟล์ตัวอย่าง</pre>
+<footer class="row between studio-footer"><span id="status" role="status">ข้อมูลตัวอย่าง · ออฟไลน์</span><div class="row"><button class="btn" id="inspect">ตรวจสอบคิว</button><a class="btn" href="../../documentation/v1.1-th.html">คู่มือ</a></div></footer>
+</main></div><div class="toast" id="toast" role="status" hidden></div></body></html>

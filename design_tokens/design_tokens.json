@@ -1,0 +1,248 @@
+{
+  "version": "1.0.0",
+  "modes": {
+    "light": {
+      "primary": "#007254",
+      "secondary": "#075663",
+      "accent": "#006C8D",
+      "success": "#006446",
+      "warning": "#784500",
+      "danger": "#AC243B",
+      "information": "#075B80",
+      "background": "#EDF6F6",
+      "surface": "#FFFFFF",
+      "border": "#C5D9DE",
+      "textPrimary": "#102D39",
+      "textSecondary": "#31505D",
+      "textMuted": "#4C6470",
+      "hover": "#005D45",
+      "active": "#004A38",
+      "disabled": "#E0E9EB",
+      "focus": "#00638D",
+      "selection": "#CEF3E5",
+      "onPrimary": "#FFFFFF",
+      "onDanger": "#FFFFFF",
+      "borderStrong": "#68868F",
+      "surfaceTint": "#F3FAFA",
+      "console": "#092A30",
+      "consoleText": "#9CF7DA",
+      "accentSoft": "#DFF5FC",
+      "warningSoft": "#FFF1CF",
+      "dangerSoft": "#FDE9EB"
+    },
+    "dark": {
+      "primary": "#64E5B6",
+      "secondary": "#84D8DD",
+      "accent": "#86DFFF",
+      "success": "#81EBC4",
+      "warning": "#FFCE77",
+      "danger": "#FFA8B4",
+      "information": "#8ADCFD",
+      "background": "#0A1D24",
+      "surface": "#112930",
+      "border": "#37545D",
+      "textPrimary": "#F1FAFA",
+      "textSecondary": "#BBD7DC",
+      "textMuted": "#A3BFC6",
+      "hover": "#8CF1CD",
+      "active": "#A8F8DA",
+      "disabled": "#253C43",
+      "focus": "#87DBFF",
+      "selection": "#204D48",
+      "onPrimary": "#083829",
+      "onDanger": "#4A1020",
+      "borderStrong": "#7D9BA4",
+      "surfaceTint": "#16343B",
+      "console": "#06171B",
+      "consoleText": "#9CF7DA",
+      "accentSoft": "#1B3D4E",
+      "warningSoft": "#42351D",
+      "dangerSoft": "#432734"
+    }
+  },
+  "shades": {
+    "emerald": {
+      "50": "#F2FDF9",
+      "100": "#E0FBF1",
+      "200": "#C1F6E3",
+      "300": "#94F0CF",
+      "400": "#5EE8B6",
+      "500": "#20DF9A",
+      "600": "#19B37B",
+      "700": "#148A60",
+      "800": "#0F6747",
+      "900": "#0A432E",
+      "950": "#06281C"
+    },
+    "teal": {
+      "50": "#F2FCFD",
+      "100": "#E0F7FB",
+      "200": "#C1F0F6",
+      "300": "#94E5F0",
+      "400": "#5ED8E8",
+      "500": "#20C8DF",
+      "600": "#19A0B3",
+      "700": "#147C8A",
+      "800": "#0F5C67",
+      "900": "#0A3C43",
+      "950": "#062428"
+    },
+    "mint": {
+      "50": "#F3FBF9",
+      "100": "#E4F6F1",
+      "200": "#C9EEE3",
+      "300": "#A2E2CF",
+      "400": "#73D3B6",
+      "500": "#3DC29A",
+      "600": "#319B7B",
+      "700": "#26785F",
+      "800": "#1C5947",
+      "900": "#123A2E",
+      "950": "#0B231C"
+    },
+    "sky": {
+      "50": "#F2FAFD",
+      "100": "#E0F3FB",
+      "200": "#C0E6F6",
+      "300": "#93D4F0",
+      "400": "#5DBFE9",
+      "500": "#1FA6E0",
+      "600": "#1885B4",
+      "700": "#13678B",
+      "800": "#0E4C67",
+      "900": "#093243",
+      "950": "#061E28"
+    },
+    "slate": {
+      "50": "#F6F8F9",
+      "100": "#E9EEF1",
+      "200": "#D3DDE3",
+      "300": "#B4C6CF",
+      "400": "#8FA9B7",
+      "500": "#63879C",
+      "600": "#506C7C",
+      "700": "#3E5460",
+      "800": "#2E3E48",
+      "900": "#1E292F",
+      "950": "#12181C"
+    },
+    "neutral": {
+      "50": "#FFFFFF",
+      "950": "#07171B"
+    }
+  },
+  "space": {
+    "4": 4,
+    "8": 8,
+    "12": 12,
+    "16": 16,
+    "20": 20,
+    "24": 24,
+    "32": 32,
+    "40": 40,
+    "48": 48,
+    "64": 64
+  },
+  "radius": {
+    "sm": 6,
+    "md": 10,
+    "lg": 16,
+    "xl": 24
+  },
+  "borderWidth": {
+    "default": 1,
+    "focus": 2
+  },
+  "controlHeight": {
+    "compact": 32,
+    "default": 40,
+    "large": 48
+  },
+  "iconSize": [
+    16,
+    20,
+    24,
+    32,
+    48
+  ],
+  "breakpoints": {
+    "stack": 760,
+    "wide": 1100
+  },
+  "grid": {
+    "columns": 12,
+    "gap": 16,
+    "pageMaxWidth": 1600
+  },
+  "shadow": {
+    "card": "0 10px 28px #082b3310",
+    "pop": "0 16px 36px #061b3940"
+  },
+  "font": {
+    "ui": [
+      "Noto Sans Thai",
+      "Segoe UI",
+      "Leelawadee UI",
+      "Tahoma",
+      "sans-serif"
+    ],
+    "mono": [
+      "Consolas",
+      "Leelawadee UI",
+      "Tahoma",
+      "monospace"
+    ],
+    "roles": {
+      "display": [
+        40,
+        1.25,
+        700
+      ],
+      "page": [
+        30,
+        1.35,
+        700
+      ],
+      "section": [
+        20,
+        1.45,
+        700
+      ],
+      "body": [
+        15,
+        1.6,
+        400
+      ],
+      "button": [
+        14,
+        1.4,
+        600
+      ],
+      "label": [
+        14,
+        1.4,
+        600
+      ],
+      "table": [
+        14,
+        1.6,
+        400
+      ],
+      "caption": [
+        12,
+        1.55,
+        400
+      ],
+      "status": [
+        13,
+        1.45,
+        600
+      ],
+      "console": [
+        14,
+        1.6,
+        400
+      ]
+    }
+  }
+}
